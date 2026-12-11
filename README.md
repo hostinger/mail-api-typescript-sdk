@@ -1,9 +1,9 @@
-## @hostinger/mail-sdk@1.22.1
+## @hostinger/mail-sdk@1.22.2
 
 
 
 ### Usage
 
 ```
-npm install @hostinger/mail-sdk@1.22.1 --save
+npm install @hostinger/mail-sdk@1.22.2 --save
 ```
